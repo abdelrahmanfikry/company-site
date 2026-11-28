@@ -1820,15 +1820,15 @@
           "specs": []
         },
         {
-          "image": "",
+          "image": "images/uploads/1795908681396-whatsapp-image-2026-11-28-at-12-00-57-pm.jpeg",
           "name": {
-            "ar": "",
-            "en": ""
+            "ar": "قرنبيط ",
+            "en": "Cauliflower"
           },
           "hidden": false,
           "featured": false,
           "trade": "",
-          "availability": "",
+          "availability": "available",
           "showPrice": false,
           "price": "",
           "currency": "USD",
@@ -1839,14 +1839,18 @@
           "priceFrom": false,
           "code": "",
           "hs": "",
-          "gallery": [],
+          "gallery": [
+            {
+              "src": "images/uploads/1795908877351-whatsapp-image-2026-11-28-at-12-01-00-pm.jpeg"
+            }
+          ],
           "category": {
-            "ar": "",
-            "en": ""
+            "ar": "خضروات طازجة",
+            "en": "Fresh Vegetables"
           },
           "description": {
-            "ar": "",
-            "en": ""
+            "ar": "قرنبيط مصري أبيض ناصع، برؤوس متماسكة ونظيفة وطعم طازج ومميز. خيار مثالي لمختلف وصفات الطهي، السلق، أو التحمير، مع ضمان أعلى مستويات الجودة والنضارة من المزرعة إليك مباشرة",
+            "en": "Crisp, clean Egyptian cauliflower with tight, bright white heads and a fresh, mild flavor. A versatile choice for boiling, roasting, or frying, delivering farm-fresh quality straight to your kitchen"
           },
           "longDescription": {
             "ar": "",
@@ -1857,8 +1861,64 @@
             "en": ""
           },
           "origin": {
+            "ar": "مصر",
+            "en": "Egypt"
+          },
+          "moq": {
             "ar": "",
             "en": ""
+          },
+          "packing": {
+            "ar": "",
+            "en": ""
+          },
+          "incoterms": "",
+          "specs": []
+        },
+        {
+          "image": "images/uploads/1795909025664-whatsapp-image-2026-11-28-at-12-00-57-pm.jpeg",
+          "name": {
+            "ar": "خس كابوتشي ",
+            "en": "Iceberg Lettuce"
+          },
+          "hidden": false,
+          "featured": false,
+          "trade": "",
+          "availability": "available",
+          "showPrice": false,
+          "price": "",
+          "currency": "USD",
+          "priceUnit": {
+            "ar": "",
+            "en": ""
+          },
+          "priceFrom": false,
+          "code": "",
+          "hs": "",
+          "gallery": [
+            {
+              "src": "images/uploads/1795909115783-whatsapp-image-2026-11-28-at-12-01-00-pm.jpeg"
+            }
+          ],
+          "category": {
+            "ar": "خضروات طازجة",
+            "en": "Fresh Vegetables"
+          },
+          "description": {
+            "ar": "خس كابوتشي مصري مقرمش وطازج بأوراق خضراء غنية بالماء والانتعاش. يتميز بقوامه المتماسك الذي يحافظ على قرمشته لفترة طويلة، مما يجعله الأساس المثالي للسلطات والسندويتشات",
+            "en": "Crisp, refreshing Egyptian iceberg lettuce with juicy green leaves and a sturdy texture that holds its crunch well. The ideal base for fresh salads, wraps, and sandwiches.\n Japanese Carrots"
+          },
+          "longDescription": {
+            "ar": "",
+            "en": ""
+          },
+          "season": {
+            "ar": "",
+            "en": ""
+          },
+          "origin": {
+            "ar": "مصر",
+            "en": "Egypt"
           },
           "moq": {
             "ar": "",
