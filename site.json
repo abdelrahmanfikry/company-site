@@ -1762,6 +1762,114 @@
           },
           "incoterms": "",
           "specs": []
+        },
+        {
+          "image": "images/uploads/1795908312832-whatsapp-image-2026-11-28-at-12-00-57-pm.jpeg",
+          "name": {
+            "ar": "بروكلي ",
+            "en": "Broccoli"
+          },
+          "hidden": false,
+          "featured": false,
+          "trade": "",
+          "availability": "available",
+          "showPrice": false,
+          "price": "",
+          "currency": "USD",
+          "priceUnit": {
+            "ar": "",
+            "en": ""
+          },
+          "priceFrom": false,
+          "code": "",
+          "hs": "",
+          "gallery": [
+            {
+              "src": "images/uploads/1795908409281-whatsapp-image-2026-11-28-at-12-01-00-pm.jpeg"
+            }
+          ],
+          "category": {
+            "ar": "خضروات طازجة",
+            "en": "Fresh Vegetables"
+          },
+          "description": {
+            "ar": "زهور بروكلي مصرية طازجة ذات لون أخضر داكن وقوام متماسك ومقرمش. غني بالفيتامينات ومضادات الأكسدة، يُزرع ويُحصد وفق أعلى معايير الجودة ليصلك طازجاً ومحتفظاً بكامل قيمته الغذائية",
+            "en": "Fresh Egyptian broccoli florets featuring a deep green color, firm texture, and crisp bite. Packed with vitamins and antioxidants, grown and harvested under strict quality standards to arrive fresh with full nutritional value"
+          },
+          "longDescription": {
+            "ar": "",
+            "en": ""
+          },
+          "season": {
+            "ar": "",
+            "en": ""
+          },
+          "origin": {
+            "ar": "مصر",
+            "en": "Egypt"
+          },
+          "moq": {
+            "ar": "",
+            "en": ""
+          },
+          "packing": {
+            "ar": "",
+            "en": ""
+          },
+          "incoterms": "",
+          "specs": []
+        },
+        {
+          "image": "",
+          "name": {
+            "ar": "",
+            "en": ""
+          },
+          "hidden": false,
+          "featured": false,
+          "trade": "",
+          "availability": "",
+          "showPrice": false,
+          "price": "",
+          "currency": "USD",
+          "priceUnit": {
+            "ar": "",
+            "en": ""
+          },
+          "priceFrom": false,
+          "code": "",
+          "hs": "",
+          "gallery": [],
+          "category": {
+            "ar": "",
+            "en": ""
+          },
+          "description": {
+            "ar": "",
+            "en": ""
+          },
+          "longDescription": {
+            "ar": "",
+            "en": ""
+          },
+          "season": {
+            "ar": "",
+            "en": ""
+          },
+          "origin": {
+            "ar": "",
+            "en": ""
+          },
+          "moq": {
+            "ar": "",
+            "en": ""
+          },
+          "packing": {
+            "ar": "",
+            "en": ""
+          },
+          "incoterms": "",
+          "specs": []
         }
       ],
       "categories": [
