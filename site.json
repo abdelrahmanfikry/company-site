@@ -2271,6 +2271,62 @@
           },
           "incoterms": "",
           "specs": []
+        },
+        {
+          "image": "images/uploads/1795913377126-whatsapp-image-2026-11-28-at-12-00-55-pm.jpeg",
+          "name": {
+            "ar": "فلفل لمباردي ",
+            "en": "Lombardo Peppers"
+          },
+          "hidden": false,
+          "featured": false,
+          "trade": "",
+          "availability": "available",
+          "showPrice": false,
+          "price": "",
+          "currency": "USD",
+          "priceUnit": {
+            "ar": "",
+            "en": ""
+          },
+          "priceFrom": false,
+          "code": "",
+          "hs": "",
+          "gallery": [
+            {
+              "src": "images/uploads/1795913401306-whatsapp-image-2026-11-28-at-12-00-59-pm.jpeg"
+            }
+          ],
+          "category": {
+            "ar": "خضروات طازجة",
+            "en": "Fresh Vegetables"
+          },
+          "description": {
+            "ar": "فلفل لمباردي مصري طويل وطازج بلون أخضر فاتح جذاب ونكهة معتدلة مائلة للحلاوة مع لمسة حارة خفيفة. خيار ممتاز للتخليل، القلي، أو التقديم كمقبلات",
+            "en": "Long, fresh Egyptian Lombardo peppers in an eye-catching light green shade, offering a mild, slightly sweet flavor with a gentle warmth. Excellent for pickling, pan-frying, or serving as appetizers"
+          },
+          "longDescription": {
+            "ar": "",
+            "en": ""
+          },
+          "season": {
+            "ar": "",
+            "en": ""
+          },
+          "origin": {
+            "ar": "مصر",
+            "en": "Egypt"
+          },
+          "moq": {
+            "ar": "",
+            "en": ""
+          },
+          "packing": {
+            "ar": "",
+            "en": ""
+          },
+          "incoterms": "",
+          "specs": []
         }
       ],
       "categories": [
