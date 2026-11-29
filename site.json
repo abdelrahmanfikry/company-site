@@ -1930,6 +1930,62 @@
           },
           "incoterms": "",
           "specs": []
+        },
+        {
+          "image": "images/uploads/1795910590494-whatsapp-image-2026-11-28-at-12-00-55-pm.jpeg",
+          "name": {
+            "ar": "جزر ياباني",
+            "en": "Japanese Carrots "
+          },
+          "hidden": false,
+          "featured": false,
+          "trade": "",
+          "availability": "available",
+          "showPrice": false,
+          "price": "",
+          "currency": "USD",
+          "priceUnit": {
+            "ar": "",
+            "en": ""
+          },
+          "priceFrom": false,
+          "code": "",
+          "hs": "",
+          "gallery": [
+            {
+              "src": "images/uploads/1795910704851-whatsapp-image-2026-11-28-at-12-00-58-pm.jpeg"
+            }
+          ],
+          "category": {
+            "ar": "خضروات طازجة",
+            "en": "Fresh Vegetables"
+          },
+          "description": {
+            "ar": "جزر مصري (سلالة يابانية) يتميز بلونه البرتقالي الزاهي، قوامه الناعم، ومذاقه الحلو الطبيعي الخالي من المرارة. مثالي للأكل الطازج، العصائر، أو الطهي، بفضل جودته العالية وقشرته الرقيقة",
+            "en": "High-quality Egyptian-grown Japanese carrots prized for their bright orange hue, smooth texture, and naturally sweet, non-bitter taste. Great for raw snacking, juicing, or cooking, with tender skin and consistent sizing"
+          },
+          "longDescription": {
+            "ar": "",
+            "en": ""
+          },
+          "season": {
+            "ar": "",
+            "en": ""
+          },
+          "origin": {
+            "ar": "مصر",
+            "en": "Egypt"
+          },
+          "moq": {
+            "ar": "",
+            "en": ""
+          },
+          "packing": {
+            "ar": "",
+            "en": ""
+          },
+          "incoterms": "",
+          "specs": []
         }
       ],
       "categories": [
