@@ -2097,6 +2097,65 @@
           },
           "incoterms": "",
           "specs": []
+        },
+        {
+          "image": "images/uploads/1795911851485-whatsapp-image-2026-11-28-at-12-00-56-pm.jpeg",
+          "name": {
+            "ar": "خرشوف",
+            "en": " Artichoke"
+          },
+          "hidden": false,
+          "featured": false,
+          "trade": "",
+          "availability": "available",
+          "showPrice": false,
+          "price": "",
+          "currency": "USD",
+          "priceUnit": {
+            "ar": "",
+            "en": ""
+          },
+          "priceFrom": false,
+          "code": "",
+          "hs": "",
+          "gallery": [
+            {
+              "src": "images/uploads/1795911879900-whatsapp-image-2026-11-28-at-12-01-00-pm.jpeg"
+            },
+            {
+              "src": "images/uploads/1795911893026-whatsapp-image-2026-11-28-at-12-00-58-pm.jpeg"
+            }
+          ],
+          "category": {
+            "ar": "خضروات طازجة",
+            "en": "Fresh Vegetables"
+          },
+          "description": {
+            "ar": " خرشوف مصري طازج بقلوب ممتلئة وأوراق متماسكة، يشتهر بجودته العالية ونكهته الفريدة. يُحصد في ذروة موسمه ليقدم أفضل مذاق وقوام في وصفات الطهي المختلفة",
+            "en": "Fresh Egyptian artichokes with plump hearts and tight leaves, valued for their export quality and distinctive earthy flavor. Harvested at peak maturity for superior taste and texture in classic and modern recipes"
+          },
+          "longDescription": {
+            "ar": "",
+            "en": ""
+          },
+          "season": {
+            "ar": "",
+            "en": ""
+          },
+          "origin": {
+            "ar": "مصر",
+            "en": "Egypt"
+          },
+          "moq": {
+            "ar": "",
+            "en": ""
+          },
+          "packing": {
+            "ar": "",
+            "en": ""
+          },
+          "incoterms": "",
+          "specs": []
         }
       ],
       "categories": [
