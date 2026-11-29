@@ -2379,6 +2379,357 @@
           },
           "incoterms": "",
           "specs": []
+        },
+        {
+          "image": "images/uploads/1795939105950-whatsapp-image-2026-11-29-at-9-35-35-am-.jpeg",
+          "name": {
+            "ar": "تمور المجدول",
+            "en": "Medjool Dates"
+          },
+          "hidden": false,
+          "featured": false,
+          "trade": "",
+          "availability": "available",
+          "showPrice": false,
+          "price": "",
+          "currency": "USD",
+          "priceUnit": {
+            "ar": "",
+            "en": ""
+          },
+          "priceFrom": false,
+          "code": "",
+          "hs": "",
+          "gallery": [
+            {
+              "src": "images/uploads/1795939192137-whatsapp-image-2026-11-29-at-9-35-35-am.jpeg"
+            },
+            {
+              "src": "images/uploads/1795939225141-whatsapp-image-2026-11-29-at-9-35-31-am-.jpeg"
+            },
+            {
+              "src": "images/uploads/1795939237573-whatsapp-image-2026-11-29-at-9-35-36-am.jpeg"
+            }
+          ],
+          "category": {
+            "ar": "تمور مصرية",
+            "en": "Egyptian Dates"
+          },
+          "description": {
+            "ar": "تُعد تمور المجدول المصرية من بين أرقى أنواع التمور في العالم؛ فهي تتميز بحجمها الكبير وقوامها الطري، وغناها بالسكريات الطبيعية والمعادن الأساسية",
+            "en": "Egyptian Medjool dates are among the most prestigious in the world — large, soft, rich in natural sugars and essential minerals"
+          },
+          "longDescription": {
+            "ar": "",
+            "en": ""
+          },
+          "season": {
+            "ar": "أغسطس – أكتوبر",
+            "en": "August – October"
+          },
+          "origin": {
+            "ar": "الوادي الجديد وسيوة، مصر",
+            "en": "New Valley & Siwa, Egypt"
+          },
+          "moq": {
+            "ar": "",
+            "en": ""
+          },
+          "packing": {
+            "ar": "عبوات 250 جم / 500 جم / 1 كجم / صناديق 5 كجم",
+            "en": "Packs 250g / 500g / 1kg / Boxes 5kg"
+          },
+          "incoterms": "",
+          "specs": []
+        },
+        {
+          "image": "images/uploads/1795940110591-whatsapp-image-2026-11-29-at-9-35-36-am-.jpeg",
+          "name": {
+            "ar": "تمور سكري",
+            "en": "Sukkari Dates"
+          },
+          "hidden": false,
+          "featured": false,
+          "trade": "",
+          "availability": "available",
+          "showPrice": false,
+          "price": "",
+          "currency": "USD",
+          "priceUnit": {
+            "ar": "",
+            "en": ""
+          },
+          "priceFrom": false,
+          "code": "",
+          "hs": "",
+          "gallery": [
+            {
+              "src": "images/uploads/1795940083541-whatsapp-image-2026-11-29-at-9-35-35-am-.jpeg"
+            }
+          ],
+          "category": {
+            "ar": "تمور مصرية",
+            "en": "Egyptian Dates"
+          },
+          "description": {
+            "ar": "تمور السكري ذات اللون الذهبي والمذاق شديد الحلاوة؛ وهي من أكثر الأصناف طلباً في أسواق دول الخليج وأوروبا",
+            "en": "Golden Sukkari dates with an exceptionally sweet taste — among the most sought-after varieties in Gulf and European markets"
+          },
+          "longDescription": {
+            "ar": "",
+            "en": ""
+          },
+          "season": {
+            "ar": "سبتمبر – نوفمبر",
+            "en": "September – November"
+          },
+          "origin": {
+            "ar": "أسوان والوادي الجديد، مصر",
+            "en": "Aswan & New Valley, Egypt"
+          },
+          "moq": {
+            "ar": "",
+            "en": ""
+          },
+          "packing": {
+            "ar": "عبوات 250 جم / 500 جم / 1 كجم",
+            "en": "Packs 250g / 500g / 1kg"
+          },
+          "incoterms": "",
+          "specs": []
+        },
+        {
+          "image": "images/uploads/1795940485371-whatsapp-image-2026-11-29-at-9-35-35-am-.jpeg",
+          "name": {
+            "ar": "تمور برحي",
+            "en": "Barhi Dates"
+          },
+          "hidden": false,
+          "featured": false,
+          "trade": "",
+          "availability": "seasonal",
+          "showPrice": false,
+          "price": "",
+          "currency": "USD",
+          "priceUnit": {
+            "ar": "",
+            "en": ""
+          },
+          "priceFrom": false,
+          "code": "",
+          "hs": "",
+          "gallery": [
+            {
+              "src": "images/uploads/1795940543221-whatsapp-image-2026-11-29-at-9-35-36-am-.jpeg"
+            },
+            {
+              "src": "images/uploads/1795940557713-whatsapp-image-2026-11-29-at-9-35-36-am-.jpeg"
+            }
+          ],
+          "category": {
+            "ar": "تمور مصرية",
+            "en": "Egyptian Dates"
+          },
+          "description": {
+            "ar": "تمور البرحي الذهبية ذات الشكل المستدير، وتتميز بنكهة الكراميل الفريدة وقوامها الطري. وهي مثالية للأسواق الآسيوية والأوروبية",
+            "en": "Round golden Barhi dates — unique caramel flavor and soft texture. Ideal for Asian and European markets"
+          },
+          "longDescription": {
+            "ar": "تُؤكل تمور البرحي كفاكهة طازجة، وليس كحلويات مجففة. فبينما تُباع معظم الأصناف المُصدَّرة في مرحلة \"التمر\" (أي بعد تجفيفها، حيث تصبح داكنة وكثيفة وشديدة الحلاوة)، يختلف صنف البرحي؛ إذ يُقدَّر بشكل خاص في مرحلة \"الخلال\" (عندما تكون الثمرة مستديرة، صلبة، ذات لون أصفر ذهبي، وقوام مقرمش، ونكهة خفيفة ومنعشة). وفي دول الخليج وآسيا، يُعد \"برحي الخلال\" وجبة خفيفة تُقدَّم للضيوف، وتُباع عادةً في عبوات بلاستيكية مفتوحة (punnets) بدلاً من صناديق الهدايا. كما يمر هذا الصنف بمرحلة \"الرطب\"، حيث تصبح القشرة طرية وتتحول الثمرة إلى اللون الكهرماني وتفقد قوامها المقرمش، وصولاً إلى مرحلة \"التمر\" بعد جفافها. ولكل مرحلة من هذه المراحل طبيعتها الخاصة وجمهورها المستهدف، وهو ما ينعكس على السعر. نحن نوفر التمور في مراحلها الثلاث؛ لذا يوضح جدول المواصفات في هذه الصفحة الفروق بينها، فطلب \"تمور البرحي\" دون تحديد المرحلة يجعل الطلب غير واضح. تُنتج تمور البرحي المصرية بشكل رئيسي في الفيوم والوادي الجديد، حيث توفر الحرارة الجافة والمياه الجوفية بيئة مثالية لأشجار النخيل. تُحصد الثمار يدوياً وفقاً للمرحلة المطلوبة، وتُصنَّف حسب الحجم والخلو من العيوب، ثم تُعبَّأ في عبوات مهواة أو صناديق كرتونية حسب مرحلة النضج. تُعد مرحلة \"الخلال\" سريعة التلف، لذا تُشحن في حاويات مبردة عند درجة حرارة تتراوح بين 0 و2 درجة مئوية، بينما تُشحن تمور مرحلة \"التمر\" في درجات الحرارة العادية. كما يتم فحص كل دفعة للتأكد من الحجم، وتجانس اللون، ومرحلة النضج قبل التعبئة",
+            "en": "Barhi is the date you eat like fruit, not like confectionery. Most exported varieties are sold in their dried tamr stage — dark, dense and intensely sweet. Barhi is different: it is prized at the khalal stage, when the fruit is still round, firm and golden-yellow, with a crisp bite and a mild, almost fresh flavour. In the Gulf and across Asia, khalal Barhi is a snack and a hospitality item, sold in punnets rather than in gift boxes. The variety also passes through a rutab stage, when the skin softens and the fruit turns amber and loses its bite, and finally a tamr stage when it dries down. Each stage is a different product with a different buyer, and the price reflects that. We supply all three, and the specification table on this page separates them because a buyer ordering \"Barhi\" without a stage is ordering an ambiguous product. Egyptian Barhi comes mainly from Fayoum and the New Valley, where the dry heat and groundwater suit the palm. Fruit is harvested by hand at the stage the order specifies, graded for size and freedom from blemish, and packed in ventilated punnets or cartons depending on the stage. Khalal is the perishable format and ships in a reefer at 0-2°C; tamr ships at ambient. Each lot is checked for size, colour uniformity and stage before packing"
+          },
+          "season": {
+            "ar": "أغسطس – سبتمبر",
+            "en": "August – September"
+          },
+          "origin": {
+            "ar": "الفيوم والوادي الجديد، مصر",
+            "en": "Fayoum & New Valley, Egypt"
+          },
+          "moq": {
+            "ar": "",
+            "en": ""
+          },
+          "packing": {
+            "ar": "",
+            "en": ""
+          },
+          "incoterms": "",
+          "specs": []
+        },
+        {
+          "image": "images/uploads/1795940943758-whatsapp-image-2026-11-29-at-9-35-31-am-.jpeg",
+          "name": {
+            "ar": "معجون التمر",
+            "en": "Date Paste"
+          },
+          "hidden": false,
+          "featured": false,
+          "trade": "",
+          "availability": "preorder",
+          "showPrice": false,
+          "price": "",
+          "currency": "USD",
+          "priceUnit": {
+            "ar": "",
+            "en": ""
+          },
+          "priceFrom": false,
+          "code": "",
+          "hs": "",
+          "gallery": [
+            {
+              "src": "images/uploads/1795941016853-whatsapp-image-2026-11-29-at-9-35-31-am.jpeg"
+            }
+          ],
+          "category": {
+            "ar": "تمور مصرية",
+            "en": "Egyptian Dates"
+          },
+          "description": {
+            "ar": "معجون تمر طبيعي 100% مصنوع من أجود أنواع التمور المصرية، يُستخدم في صناعة الحلويات والمخبوزات، وكبديل طبيعي للسكر",
+            "en": "100% natural date paste from the finest Egyptian dates — used in confectionery, baked goods, and as a natural sugar alternative\n"
+          },
+          "longDescription": {
+            "ar": "معجون التمر هو المكون الذي يسمح للمصنّع بوضع عبارة \"حلاوة طبيعية\" على العبوة دون الحاجة إلى تغيير تركيبة المنتج. إنه ببساطة تمر منزوع النوى، مطحون ومتجانس، بدون أي إضافات أو مواد مُزالة. لا سكر، لا شراب جلوكوز، ولا مواد حافظة. ولأن السكر الطبيعي في التمر يكون مذابًا فيه، يُحلي المعجون العجين بنفس طريقة الشراب، ولكنه يُضفي عليه قوامًا ولونًا ونكهة كراميل خفيفة لا يُمكن للسكر المكرر توفيرها. المواصفات التي يتفاوض عليها المشترون هي القوام. يُوصف المعجون بوحدة بريكس ولون محدد. يتراوح المعجون القياسي بين 70 و75 بريكس: متماسك بما يكفي ليحافظ على شكله عند غرفه، وناعم بما يكفي ليمتزج مع خليط الكيك دون تكتلات. أما المعجون الداكن المصنوع من ثمار ناضجة تمامًا، فيكون أكثر حلاوة وأقرب إلى الكراميل، وهو مناسب لحشوات المخبوزات واستخدامات الشوكولاتة. معجون التمر الأخف المصنوع من تمر البرحي أو أنواع مشابهة يكون أقل حدةً، وهو أنسب للاستخدام في المنتجات التي يُفضل أن يكون طعم التمر فيها خفيفًا، مثل ألواح الحبوب أو كمادة رابطة في وجبات الطاقة الخفيفة. نوفر المعجون في براميل بلاستيكية غذائية محكمة الإغلاق، مع إمكانية التعبئة المعقمة داخل البرميل لضمان سلامة المنتج أثناء النقل لمسافات أطول. يتم فحص كل دفعة للتأكد من نسبة السكر (بريكس)، والرطوبة، واللون، والحالة الميكروبيولوجية قبل إغلاقها، وتُشحن البراميل في درجة حرارة الغرفة داخل حاوية جيدة التهوية",
+            "en": "Date paste is the ingredient that lets a manufacturer put a clean-label sweetness claim on a pack without reformulating around it. It is simply dates — pitted, ground and homogenised — with nothing added and nothing removed. No sugar, no glucose syrup, no preservative. Because the natural sugar in the fruit is already in solution, paste sweetens a dough the same way syrup would, but it also brings body, colour and a slight caramel note that refined sugar cannot. The specification that buyers actually negotiate is consistency. Paste is described by Brix and by colour band. A standard paste sits in the 70-75 Brix range: firm enough to hold a shape when scooped, soft enough to blend into a batter without lumps. A darker paste made from fully matured fruit reads sweeter and more caramel-like, which suits bakery fillings and chocolate applications; a lighter paste made from Barhi or similar varieties is milder and works better where the date flavour should stay in the background, such as cereal bars or as a binder in energy snacks. We supply paste in food-grade plastic drums, hermetically sealed, with the option of aseptic bag-in-drum for longer transit. Every lot is checked for Brix, moisture, colour and microbiological status before it is sealed, and drums are shipped at ambient in a ventilated container"
+          },
+          "season": {
+            "ar": "متوفر على مدار العام",
+            "en": "Year-round"
+          },
+          "origin": {
+            "ar": "مصر",
+            "en": "Egypt"
+          },
+          "moq": {
+            "ar": "",
+            "en": ""
+          },
+          "packing": {
+            "ar": "براميل بلاستيكية مخصصة للمواد الغذائية، سعة 12.5/25 كجم",
+            "en": "Food-grade plastic drums 12.5/25 kg"
+          },
+          "incoterms": "",
+          "specs": []
+        },
+        {
+          "image": "images/uploads/1795941579812-whatsapp-image-2026-11-29-at-9-35-31-am-.jpeg",
+          "name": {
+            "ar": "دبس التمر ",
+            "en": "Date Syrup "
+          },
+          "hidden": false,
+          "featured": false,
+          "trade": "",
+          "availability": "available",
+          "showPrice": false,
+          "price": "",
+          "currency": "USD",
+          "priceUnit": {
+            "ar": "",
+            "en": ""
+          },
+          "priceFrom": false,
+          "code": "",
+          "hs": "",
+          "gallery": [
+            {
+              "src": "images/uploads/1795941652127-whatsapp-image-2026-11-29-at-9-35-31-am-.jpeg"
+            },
+            {
+              "src": "images/uploads/1795941670737-whatsapp-image-2026-11-29-at-9-35-35-am-.jpeg"
+            },
+            {
+              "src": "images/uploads/1795941702173-whatsapp-image-2026-11-29-at-9-35-35-am-.jpeg"
+            }
+          ],
+          "category": {
+            "ar": "تمور مصرية",
+            "en": "Egyptian Dates"
+          },
+          "description": {
+            "ar": "شراب تمر طبيعي غني بالمعادن والفيتامينات، بديل صحي للسكر المكرر. مطلوب بكثرة في أسواق الأغذية الصحية الأوروبية والأمريكية",
+            "en": "Natural date syrup rich in minerals and vitamins — a healthy alternative to refined sugar. In demand in European and American health food markets"
+          },
+          "longDescription": {
+            "ar": "شراب التمر - أو دبس التمر هو أقدم مُحلي في المنطقة، وفي العقد الأخير، كان من أسرع خطوط الإنتاج نموًا في قطاع الأغذية الصحية. هو مستخلص التمر المغلي: يُطهى التمر في الماء، ثم يُعصر، ويُترك ليتبخر حتى يصبح السائل كثيفاً كقطر قابل للسكب. لا يُضاف إليه أي شيء. تكمن جاذبية هذا المنتج بالنسبة للمستهلك العادي في بساطته؛ فهو بديل للسكر المكرر يمنح درجة حلاوة مماثلة تقريباً، مع تميزه بمحتوى غني بالمعادن ونكهة داكنة تشبه نكهة الشعير. يُعد هذا المنتج إضافة مثالية للفطائر (البان كيك)، والزبادي، وعصيدة الشوفان، كما يمكن استخدامه في تحضير التتبيلات. وتُعد العبوة سعة 500 جرام هي الأكثر رواجاً في قطاع التجزئة؛ فهي بحجم مناسب للتجربة الأولى، وذات وزن يجعل سعر الكيلوجرام الواحد مقبولاً للمستهلك، كما تضمن العبوة الزجاجية الحفاظ على استقرار الشراب دون الحاجة إلى تبريده قبل الفتح. يحتوي كل صندوق على 15 زجاجة، وهو عدد مثالي لترتيب الصناديق على منصات الشحن (الباليتات)، كما يتناسب حجم الصندوق مع متطلبات التخزين والعرض لدى الموزعين. تعتمد عملية الإنتاج على تكثيف السائل (التبخير)، لذا فإن العامل الحاسم هو ضبط درجة التركيز (مقياس بريكس) واللزوجة بدقة. يتم قياس كل دفعة إنتاج قبل التعبئة، ثم يُعبأ الشراب وهو ساخن في زجاجات تُغلق فوراً؛ حيث يضمن تبريد الشراب إحكام غلق العبوة. تخضع الزجاجات للفحص للتأكد من مستوى التعبئة، وقوة إحكام الغطاء، واستقامة الملصق، وتُشحن الصناديق في حاويات جافة",
+            "en": "Date syrup — dibs in Arabic — is the oldest sweetener in the region and, in the last decade, one of the fastest-growing retail lines in health food. It is boiled-down date extract: dates cooked in water, pressed, then reduced until the liquid thickens to a pourable syrup. Nothing is added. Its appeal to a retail buyer is straightforward — it replaces refined sugar at roughly the same sweetness level while carrying a mineral content and a darker, malt-like flavour that works on pancakes, yogurt, porridge and in marinades. The 500 g bottle is the format that actually sells in retail. It is small enough for a first trial purchase, heavy enough that the price per kilo still reads well, and glass keeps the syrup stable without refrigeration before opening. Each carton holds 15 bottles, which is a layer-friendly count for a pallet build and a workable case size for a distributor's shelf planogram. Production is a reduction process, so the key control is Brix and viscosity consistency. We measure every batch before filling, then hot-fill into glass and cap immediately so the seal is created by the cooling syrup. Bottles are checked for fill level, cap torque and label alignment, and cartons are shipped in a dry container"
+          },
+          "season": {
+            "ar": "متاح طوال العام",
+            "en": "Year-round"
+          },
+          "origin": {
+            "ar": "محافظة الوادي الجديد وقنا، مصر",
+            "en": "New Valley & Qena, Egypt"
+          },
+          "moq": {
+            "ar": "",
+            "en": ""
+          },
+          "packing": {
+            "ar": "زجاجات أو براميل حسب الطلب",
+            "en": "Bottles or drums as requested"
+          },
+          "incoterms": "",
+          "specs": []
+        },
+        {
+          "image": "images/uploads/1795942209671-whatsapp-image-2026-11-29-at-9-35-36-am-.jpeg",
+          "name": {
+            "ar": "تمور فاخرة محشوة بالمكسرات",
+            "en": "Nut-Stuffed Premium Dates"
+          },
+          "hidden": false,
+          "featured": false,
+          "trade": "",
+          "availability": "preorder",
+          "showPrice": false,
+          "price": "",
+          "currency": "USD",
+          "priceUnit": {
+            "ar": "",
+            "en": ""
+          },
+          "priceFrom": false,
+          "code": "",
+          "hs": "",
+          "gallery": [
+            {
+              "src": "images/uploads/1795942333774-whatsapp-image-2026-11-29-at-9-35-35-am-.jpeg"
+            }
+          ],
+          "category": {
+            "ar": "تمور مصرية",
+            "en": "Egyptian Dates"
+          },
+          "description": {
+            "ar": "تمور فاخرة محشوة باللوز والفستق والجوز، مُعبأة في علب هدايا أنيقة تناسب الأسواق الراقية والمناسبات الخاصة",
+            "en": "Luxury dates stuffed with almonds, pistachios, and walnuts — packaged in elegant gift boxes for upscale markets and special occasions"
+          },
+          "longDescription": {
+            "ar": "",
+            "en": ""
+          },
+          "season": {
+            "ar": "متوفرة طوال العام",
+            "en": "Year-round"
+          },
+          "origin": {
+            "ar": "مصر",
+            "en": "Egypt"
+          },
+          "moq": {
+            "ar": "",
+            "en": ""
+          },
+          "packing": {
+            "ar": "علب هدايا بأوزان 250 جم / 500 جم / 1 كجم",
+            "en": "Gift boxes 250g / 500g / 1kg"
+          },
+          "incoterms": "",
+          "specs": []
         }
       ],
       "categories": [
@@ -2404,6 +2755,12 @@
           "name": {
             "ar": "مبيدات زراعية",
             "en": "Pesticides"
+          }
+        },
+        {
+          "name": {
+            "ar": "تمور مصرية",
+            "en": "Egyptian Dates"
           }
         }
       ]
