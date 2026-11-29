@@ -2156,6 +2156,65 @@
           },
           "incoterms": "",
           "specs": []
+        },
+        {
+          "image": "images/uploads/1795912109954-whatsapp-image-2026-11-28-at-12-00-56-pm.jpeg",
+          "name": {
+            "ar": " فلفل ألوان",
+            "en": "Bell Peppers"
+          },
+          "hidden": false,
+          "featured": false,
+          "trade": "",
+          "availability": "available",
+          "showPrice": false,
+          "price": "",
+          "currency": "USD",
+          "priceUnit": {
+            "ar": "",
+            "en": ""
+          },
+          "priceFrom": false,
+          "code": "",
+          "hs": "",
+          "gallery": [
+            {
+              "src": "images/uploads/1795912345454-whatsapp-image-2026-11-28-at-12-00-58-pm.jpeg"
+            },
+            {
+              "src": "images/uploads/1795912362307-whatsapp-image-2026-11-28-at-12-00-59-pm.jpeg"
+            }
+          ],
+          "category": {
+            "ar": "خضروات طازجة",
+            "en": "Fresh Vegetables"
+          },
+          "description": {
+            "ar": "أحمر & أصفر ",
+            "en": "Red & Yellow "
+          },
+          "longDescription": {
+            "ar": "فلفل حلو (ألوان) مصري بألوان زاهية وجذابة وقشرة لامعة، يتميز بجدرانه السميكة ومذاقه الحلو المقرمش. يضيف لوناً ونكهة مميزة للسلطات، المشويات، والأطباق الرئيسية",
+            "en": "Bright, glossy Egyptian red and yellow bell peppers with thick walls and a sweet, crisp crunch. They add vibrant color and rich flavor to salads, grilled dishes, stir-fries, and main courses"
+          },
+          "season": {
+            "ar": "",
+            "en": ""
+          },
+          "origin": {
+            "ar": "مصر",
+            "en": "Egypt"
+          },
+          "moq": {
+            "ar": "",
+            "en": ""
+          },
+          "packing": {
+            "ar": "",
+            "en": ""
+          },
+          "incoterms": "",
+          "specs": []
         }
       ],
       "categories": [
